@@ -25,6 +25,6 @@ Every milestone ends with a commit, PR, required checks, and merge to main. Reco
 
 ## Current delivery status — 2026-12-12
 
-M0 and the core M1/M2 implementations are merged. M3 policy comparisons and M4 descriptive monitoring are implemented with measured local reports; full-size PostgreSQL replay is being added to CI. Core M4 API/audit tests passed real PostgreSQL. M5 dashboard merged after Python, PostgreSQL and six browser checks; Pages deployment is running. M6 interview/learning/BI guidance is prepared.
+Core research implementation and public demo delivered through PRs #1–#5. M1 full-scale import/replay verified in CI: 170,683 rows and 960,646,092 minor units, unchanged after replay. M2 four-model benchmark, M3 policy comparison, M4 local API/audit and descriptive monitoring, M5 tested dashboard, and M6 learning/interview/BI guidance are published. Live website verified.
 
-Explicit scope limits: optional Airflow DAG and Docker runtime are not locally validated; no PBIX is claimed; Azure is an assessment only; no authenticated public backend or automatic drift alerts. Model artifacts are hash-versioned and tracked with MLflow, without an automated promotion service.
+Remaining optional integrations are explicitly unvalidated: Airflow runtime, Docker runtime in this development environment, native Power BI PBIX and Azure deployment. Public authenticated backend, automatic drift alerts and model promotion are not implemented. These limits must remain visible in future resume or portfolio claims.

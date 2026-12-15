@@ -1,4 +1,4 @@
-# Sentinel Analytics
+# Sentinel Analytics – Financial Fraud Detection
 
 Which transactions should investigators review when capacity is limited and false alarms have a cost?
 
@@ -6,7 +6,7 @@ Sentinel Analytics is a production-inspired financial transaction monitoring pro
 
 **Status:** Public research implementation: synthetic data pipeline, PostgreSQL ingestion, four trained models, local FastAPI investigation service, and tested React dashboard. Website publication uses GitHub Pages. This is not a production banking system.
 
-[Public dashboard](https://jabrielabdillle.github.io/sentinel-analytics/) · [Model card](docs/MODEL_CARD.md) · [Policy results](docs/POLICY_MONITORING.md) · [Run locally](docs/OPERATIONS.md) · [Interview guide](docs/INTERVIEW.md)
+[Public dashboard](https://jabrielabdillle.github.io/Sentinel-Analytics-Financial-Fraud-Detection/) · [Model card](docs/MODEL_CARD.md) · [Policy results](docs/POLICY_MONITORING.md) · [Run locally](docs/OPERATIONS.md) · [Interview guide](docs/INTERVIEW.md)
 
 Measured local benchmark: 170,683 validated records; 32,254 test transactions; validation-selected XGBoost test AP 0.255938. Four classifiers/anomaly models are compared. Financial benefits are explicitly simulated in SMU.
 
